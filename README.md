@@ -14,9 +14,9 @@ Glide runs locally and does not require an account, an internet connection after
 
 ## Install and run
 
-### Option A — download a release
+### Option A — download the prebuilt app
 
-If a prebuilt release is available on this repository's **Releases** page, download and extract its ZIP archive. Drag `Glide.app` into your Applications folder, then open the app. If macOS warns that the locally signed app cannot be verified, use the source-build option below. Do not disable Gatekeeper.
+[Download Glide for macOS (universal ZIP)](downloads/Glide-macOS-universal.zip). On GitHub, open the link and click **Download raw file**, then extract the ZIP archive. Drag `Glide.app` into your Applications folder, then open the app. If macOS warns that the locally signed app cannot be verified, use the source-build option below. Do not disable Gatekeeper.
 
 ### Option B — build it yourself
 
