@@ -19,7 +19,7 @@ for architecture in arm64 x86_64; do
     swiftc -swift-version 5 -target "${architecture}-apple-macos14" -module-cache-path "$cache" -O *.swift -o "$temp/Glide-$architecture"
 done
 xcrun lipo -create "$temp/Glide-arm64" "$temp/Glide-x86_64" -output "$app/Contents/MacOS/Glide"
-xcrun lipo -verify_arch arm64 x86_64 "$app/Contents/MacOS/Glide"
+xcrun lipo "$app/Contents/MacOS/Glide" -verify_arch arm64 x86_64
 codesign --force --sign - --identifier local.navraj.glide "$app"
 codesign --verify --deep --strict --verbose=2 "$app"
 
